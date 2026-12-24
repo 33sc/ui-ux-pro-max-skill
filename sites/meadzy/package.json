@@ -1,0 +1,13 @@
+{
+  "name": "meadzy-site",
+  "private": true,
+  "type": "module",
+  "description": "meadzy.com — static site built from content/site.json",
+  "scripts": {
+    "build": "node src/build.mjs",
+    "build:prod": "SITE_ENV=production node src/build.mjs",
+    "serve": "node scripts/serve.mjs",
+    "test": "node tests/run.mjs"
+  },
+  "engines": { "node": ">=18" }
+}

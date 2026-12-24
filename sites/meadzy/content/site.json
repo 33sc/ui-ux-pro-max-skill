@@ -1,0 +1,325 @@
+{
+  "_readme": "Everything editable on the site lives in this file. Change a value, run `npm run build` (or redeploy) and every page updates. See HANDOVER.md, section 'Editing content'.",
+
+  "brand": {
+    "name": "Meadzy",
+    "owner": "Jason Meads",
+    "firstName": "Jason",
+    "tagline": "Your people. Your music.",
+    "base": "Southsea, Portsmouth",
+    "region": "Hampshire",
+    "serviceArea": ["Portsmouth", "Southsea", "Southampton", "Hampshire", "the South Coast"],
+    "yearsDjing": "five years",
+    "collective": "Sundown Sounds"
+  },
+
+  "contact": {
+    "email": "vibes@meadzy.com",
+    "phone": "",
+    "replyPromise": "within 24 hours"
+  },
+
+  "social": [
+    { "label": "Instagram", "handle": "@meadzy333", "url": "https://www.instagram.com/meadzy333" },
+    { "label": "SoundCloud", "handle": "meadzy333", "url": "https://soundcloud.com/meadzy333" }
+  ],
+
+  "availability": {
+    "show": true,
+    "message": "Now taking bookings for 2027"
+  },
+
+  "form": {
+    "_note": "Paste a free Web3Forms access key (web3forms.com, set up with vibes@meadzy.com) to switch on form delivery. While it is empty the form never pretends to send: it opens a pre-filled email instead.",
+    "web3formsKey": "",
+    "endpoint": "https://api.web3forms.com/submit"
+  },
+
+  "seo": {
+    "siteUrl": "https://meadzy.com",
+    "productionHosts": ["meadzy.com", "www.meadzy.com"],
+    "defaultTitle": "Meadzy | Wedding, Party & Event DJ in Portsmouth, Southsea & Hampshire",
+    "defaultDescription": "Meadzy is Jason, a Southsea DJ playing soul, disco, house and more at weddings, parties, venues and work events across Portsmouth and Hampshire.",
+    "ogImage": "/img/gen/og-1200.webp"
+  },
+
+  "hero": {
+    "kicker": "Meadzy — DJ / Southsea, UK",
+    "lines": ["Your people.", "Your music."],
+    "intro": "I'm Jason, a Southsea-based wedding and event DJ bringing soul, disco, house and everything in between to celebrations across Hampshire and the South Coast.",
+    "reassurance": ["Sound and lighting included", "Personalised music planning", "Replies within 24 hours"],
+    "image": "headphones",
+    "imageAlt": "Jason, the DJ behind Meadzy, wearing headphones and mixing on a controller",
+    "featuredMix": "soul"
+  },
+
+  "statement": "Soul at seven, jungle at one. Every set is built around the people in the room, not a playlist written in advance.",
+
+  "genres": ["Soul", "Funk", "Disco", "House", "80s", "90s", "Reggae", "Drum & bass", "Jungle", "Latin house"],
+
+  "mixes": [
+    {
+      "id": "soul",
+      "title": "Soul Mix",
+      "genre": "Soul",
+      "mood": "Smooth vocals and timeless classics. Recorded live at Outside-In, Southsea.",
+      "length": "1:20:40",
+      "suits": "Drinks receptions, dinners and the first hour of any party",
+      "url": "https://soundcloud.com/meadzy333/soul-mix",
+      "art": "soul",
+      "colors": { "bg": "#F1E3C8", "ink": "#3B2416", "accent": "#C8531E" }
+    },
+    {
+      "id": "disco-funk",
+      "title": "Disco / Funk Mix",
+      "genre": "Disco & funk",
+      "mood": "Feel-good grooves from a live set at Outside-In.",
+      "length": "1:32:38",
+      "suits": "Birthdays, weddings and anyone who says they don't dance",
+      "url": "https://soundcloud.com/meadzy333/discofunk-mix",
+      "art": "disco",
+      "colors": { "bg": "#FF573D", "ink": "#1A1210", "accent": "#F5C84C" }
+    },
+    {
+      "id": "house",
+      "title": "House Mix",
+      "genre": "House",
+      "mood": "Chill waves building to anthems.",
+      "length": "",
+      "suits": "Bars, late nights and the part of the party where it all kicks off",
+      "url": "https://soundcloud.com/meadzy333/chillinhousewav",
+      "art": "house",
+      "colors": { "bg": "#E9E6E0", "ink": "#121212", "accent": "#FF573D" }
+    },
+    {
+      "id": "80s",
+      "title": "80s Mix",
+      "genre": "80s",
+      "mood": "Synth-pop anthems, played properly.",
+      "length": "",
+      "suits": "Themed nights, 40ths and 50ths, and every wedding with an aunt",
+      "url": "https://soundcloud.com/meadzy333/80s-mix",
+      "art": "eighties",
+      "colors": { "bg": "#1D2B3A", "ink": "#F5F0E7", "accent": "#E8B96C" }
+    },
+    {
+      "id": "latin-house",
+      "title": "Latin House Mix",
+      "genre": "Latin house",
+      "mood": "Warm, rolling and made for dancing.",
+      "length": "1:01:36",
+      "suits": "Summer parties, terraces and food halls",
+      "url": "https://soundcloud.com/meadzy333/latin-house-mix",
+      "art": "latin",
+      "colors": { "bg": "#B4502F", "ink": "#F7E7CF", "accent": "#F2C38B" }
+    },
+    {
+      "id": "humpday",
+      "title": "Humpday Housin'",
+      "genre": "House",
+      "mood": "Midweek, steady grooves.",
+      "length": "",
+      "suits": "Midweek bar sessions and relaxed hospitality sets",
+      "url": "https://soundcloud.com/meadzy333/humpday-housin",
+      "art": "humpday",
+      "colors": { "bg": "#1B1B1B", "ink": "#F5F0E7", "accent": "#FF573D" }
+    }
+  ],
+
+  "events": [
+    {
+      "id": "weddings",
+      "number": "01",
+      "name": "Weddings",
+      "heading": "From your first dance to the last song.",
+      "body": "We plan the music together before the day: your first dance, the songs that mean something, the ones to avoid at all costs. On the night I keep things gentle through the drinks and the meal, play around the speeches, then build the floor so your grandparents and your mates are dancing to the same records.",
+      "points": ["Personal music planning before the day", "Music for every generation in the room", "Must-plays played, do-not-plays never", "Microphone for speeches"],
+      "image": "vaults-set",
+      "imageAlt": "Jason mixing on CDJs in front of a Chilean flag",
+      "formType": "Wedding",
+      "page": "/wedding-dj-portsmouth"
+    },
+    {
+      "id": "parties",
+      "number": "02",
+      "name": "Birthdays & private parties",
+      "heading": "A proper party, whatever the occasion.",
+      "body": "30ths, 40ths, 50ths, anniversaries, engagements and family get-togethers. Tell me the eras your guests love and I'll build the night around them. Planning a surprise? I keep it between me and the organiser, set up quietly and time the big moment with you.",
+      "points": ["Favourite eras and guest requests", "Surprise parties kept quiet", "Help with speeches, cake and the big moments"],
+      "image": "og",
+      "imageAlt": "Jason behind the decks in green and red laser light",
+      "formType": "Birthday",
+      "page": "/party-dj-portsmouth"
+    },
+    {
+      "id": "bars",
+      "number": "03",
+      "name": "Pubs & bars",
+      "heading": "Give people a reason to stay.",
+      "body": "I play The Vaults and bars across town, so I know how a room fills up and how quickly it empties when the music is wrong. I read who's in, keep the early evening easy and lift the tempo when the room is ready. One-off nights, theme nights and regular slots.",
+      "points": ["One-off nights and regular slots", "My own sound system and party lights", "Set up before doors"],
+      "image": "food-hall-set",
+      "imageAlt": "Jason DJing at a busy food hall with festoon lights",
+      "formType": "Venue booking",
+      "page": "/venue-dj"
+    },
+    {
+      "id": "hospitality",
+      "number": "04",
+      "name": "Restaurants, lounges & food halls",
+      "heading": "Music that knows when to take a step back.",
+      "body": "Soul and funk while people eat and talk, house and disco when the room wants to move. Daytime and early-evening sets that sit underneath conversation and build naturally, so people stay for another round.",
+      "points": ["Relaxed daytime and early-evening sets", "Volume and tempo that suit diners", "Energy that builds when the room is ready"],
+      "image": "food-hall-set",
+      "imageAlt": "A food hall full of diners while Jason plays in the corner",
+      "formType": "Venue booking",
+      "page": "/venue-dj"
+    },
+    {
+      "id": "corporate",
+      "number": "05",
+      "name": "Corporate events",
+      "heading": "From welcome drinks to the dancefloor.",
+      "body": "Christmas parties, summer socials, awards nights and launches. Clean sets with radio edits, quiet music through dinner, a mic for speeches, walk-up music for awards, and set times agreed with your venue. You get a written quote, and an invoice with your PO number if you need one.",
+      "points": ["Clean sets, nothing awkward", "Mic for speeches and awards", "Written quote and PO-friendly invoice"],
+      "image": "og",
+      "imageAlt": "Jason DJing under lasers at a venue",
+      "formType": "Corporate event",
+      "page": "/corporate-event-dj"
+    },
+    {
+      "id": "themed",
+      "number": "06",
+      "name": "Themed nights",
+      "heading": "Pick an era. Bring your people.",
+      "body": "70s disco, 80s, 90s rave, soul and funk, reggae, drum and bass, jungle and Latin house. These aren't playlists I've looked up: it's what I listen to and what I play. Tell me the night you want to run.",
+      "points": ["70s disco, 80s and 90s rave", "Soul, funk and reggae", "Drum & bass, jungle and Latin house"],
+      "image": "hands",
+      "imageAlt": "Hands on a DJ controller lit in pink and purple",
+      "formType": "Something else",
+      "page": "/venue-dj"
+    }
+  ],
+
+  "testimonials": [
+    { "quote": "Meadzy provided us an amazing evening of music that kept people happy all evening.", "name": "Luke", "context": "The Vaults, Southsea", "tags": ["venue", "home"] },
+    { "quote": "Working with Meadzy was a joyful experience. He's easy to work with and really knows how to put a set together.", "name": "Dan", "context": "Private event", "tags": ["party", "wedding", "home"] },
+    { "quote": "Meadzy has helped run a number of events with us. I highly recommend him.", "name": "Anton", "context": "Project Narnia", "tags": ["corporate", "venue", "home"] },
+    { "quote": "Jason created an amazing atmosphere, the dancefloor was full all night!", "name": "", "context": "Birthday party, Portsmouth", "tags": ["party", "wedding"] }
+  ],
+
+  "about": {
+    "heading": "Hi, I'm Jason.",
+    "subheading": "The person behind Meadzy.",
+    "image": "portrait-graffiti",
+    "imageAlt": "Portrait of Jason in a cap and orange hoodie against a graffiti wall",
+    "secondaryImage": "selfie",
+    "secondaryImageAlt": "Jason smiling outdoors on a sunny day",
+    "paragraphs": [
+      "I'm Jason, a DJ from Southsea with a love of good music and a soft spot for a properly full dancefloor.",
+      "My taste runs from soul, funk and disco through to house, reggae, jungle and drum & bass. What I play depends on who's in front of me.",
+      "For the last five years I've played bars, pub back rooms, food halls, birthdays, work dos and parties across Portsmouth and Southsea. I co-founded Sundown Sounds, a Southsea collective of DJs who put on their own parties.",
+      "Before an event, I want to know what you love, what you definitely don't want to hear and which songs will have your friends running across the room. On the night, I'll take care of the rest.",
+      "Away from the decks I'm a dad of four, so a room full of different ages and opinions doesn't faze me."
+    ],
+    "facts": [
+      "Co-founder of Sundown Sounds, a Southsea DJ collective",
+      "One of the hundred DJs at Old Guard, the yearly charity day at The Vaults",
+      "Plays on CDJs, with every set built for the crowd in front of him",
+      "Brings a sound system that fills a hall, plus party lights"
+    ]
+  },
+
+  "recordBag": [
+    { "genre": "Soul & Motown", "note": "Where the night starts" },
+    { "genre": "Disco & funk", "note": "Where it gets going" },
+    { "genre": "House", "note": "Where it peaks" },
+    { "genre": "Reggae", "note": "For the warm moments" },
+    { "genre": "Jungle & drum & bass", "note": "For the people still standing at one" }
+  ],
+
+  "packages": {
+    "intro": "Every package includes a pre-event music consultation, full setup and pack-down.",
+    "note": "Final pricing depends on location, event length and what you need. I'll confirm everything in a personal quote.",
+    "help": "Not sure which package fits? Tell me what you're planning and I'll help you choose.",
+    "featuredLabel": "Recommended",
+    "items": [
+      {
+        "id": "classic",
+        "side": "A1",
+        "name": "The Classic Party",
+        "price": 295,
+        "duration": "3 hours of music",
+        "for": "Relaxed celebrations, family parties and earlier finishes.",
+        "difference": "Great music and a welcoming atmosphere, without the extras.",
+        "includes": ["3 hours of music", "Sound system and party lighting", "Personalised playlist planning", "Guest requests welcome"],
+        "featured": false
+      },
+      {
+        "id": "experience",
+        "side": "A2",
+        "name": "The Meadzy Experience",
+        "price": 495,
+        "duration": "Up to 5 hours of music",
+        "for": "Birthdays, anniversaries and parties that want a full dancefloor.",
+        "difference": "Built to keep the dancefloor full from start to finish, with hosting and a mic for speeches.",
+        "includes": ["Everything in The Classic Party", "Up to 5 hours of music", "Enhanced lighting", "Wireless microphone for speeches", "Hosting and crowd engagement", "Early setup before guests arrive"],
+        "featured": true
+      },
+      {
+        "id": "full",
+        "side": "B1",
+        "name": "The Full Celebration",
+        "price": 695,
+        "duration": "Extended time or a late finish",
+        "for": "Weddings and bigger celebrations with a running order.",
+        "difference": "Music from the drinks reception to the last song, with the timings coordinated for you.",
+        "includes": ["Everything in The Meadzy Experience", "Extended time or late finish", "Drinks reception music", "Upgraded lighting", "Event timeline coordination"],
+        "featured": false
+      }
+    ],
+    "compare": [
+      { "label": "Music", "values": ["3 hours", "Up to 5 hours", "Extended or late finish"] },
+      { "label": "Sound system", "values": [true, true, true] },
+      { "label": "Lighting", "values": ["Party lighting", "Enhanced", "Upgraded"] },
+      { "label": "Playlist planning", "values": [true, true, true] },
+      { "label": "Guest requests", "values": [true, true, true] },
+      { "label": "Wireless mic for speeches", "values": [false, true, true] },
+      { "label": "Hosting and crowd engagement", "values": [false, true, true] },
+      { "label": "Early setup before guests arrive", "values": [false, true, true] },
+      { "label": "Drinks reception music", "values": [false, false, true] },
+      { "label": "Event timeline coordination", "values": [false, false, true] }
+    ]
+  },
+
+  "steps": [
+    { "title": "Check my date", "body": "Tell me the date, the venue and what you're celebrating. I'll reply within 24 hours with availability and a personal quote." },
+    { "title": "Plan the music", "body": "Your must-plays, your do-not-plays, the big moments and the mood you want. We build the night together." },
+    { "title": "Enjoy the night", "body": "I arrive about an hour early, read the room all night and pack down after. You just enjoy your party." }
+  ],
+
+  "faqs": [
+    { "q": "How far in advance should I book?", "a": "As early as you can once you have a date and a venue. Popular weekends go first, and most work Christmas parties are booked in September and October.", "tags": ["home", "wedding", "corporate", "party"] },
+    { "q": "Can we choose our own music?", "a": "Yes. Send me your must-plays and I'll build the night around them. Every package includes personalised playlist planning.", "tags": ["home", "wedding", "party"] },
+    { "q": "Can we give you a do-not-play list?", "a": "Please do. Your do-not-play list gets followed, no exceptions.", "tags": ["home", "wedding", "party"] },
+    { "q": "Do you take requests?", "a": "Yes. Guests are welcome to ask for songs on the night, and I fit them in where they work for the room.", "tags": ["home", "party", "wedding"] },
+    { "q": "Do you provide sound and lighting?", "a": "Yes. I bring a sound system that fills a hall, plus party lights. The Meadzy Experience and The Full Celebration add enhanced and upgraded lighting.", "tags": ["home", "venue", "wedding", "party", "corporate"] },
+    { "q": "Can you play music for different generations?", "a": "That's the job. I mix the decades so grandparents, teenagers and everyone in between get their moment, and nobody sits out for long.", "tags": ["home", "wedding", "party"] },
+    { "q": "Do you travel outside Portsmouth?", "a": "I cover Portsmouth, Southsea, Southampton and across Hampshire and the South Coast. Further afield? Ask, I travel for the right party.", "tags": ["home", "wedding", "party", "corporate", "venue"] },
+    { "q": "Can you provide a microphone for speeches?", "a": "Yes. A wireless microphone for speeches is included in The Meadzy Experience and The Full Celebration. Just ask if you need one with The Classic Party.", "tags": ["wedding", "corporate", "party"] },
+    { "q": "Can you keep the music clean for a work event?", "a": "Yes. Work sets use radio edits, and I steer clear of anything that would make HR wince, unless you tell me otherwise.", "tags": ["corporate"] },
+    { "q": "Can you play a specific genre or a themed night?", "a": "70s disco, 80s, 90s rave, soul and funk, reggae, drum and bass, jungle and Latin house. Tell me the night you want to run.", "tags": ["home", "venue", "party"] },
+    { "q": "Do you do karaoke?", "a": "No. I keep it to DJing and do that properly.", "tags": ["party"] },
+    { "q": "How do I get a personalised quote?", "a": "Send the enquiry form or email vibes@meadzy.com with your date, venue and what you're celebrating. I'll reply with a personal quote within 24 hours.", "tags": ["home", "wedding", "party", "corporate", "venue"] },
+    { "q": "What happens after I enquire?", "a": "I check the date, then reply personally with availability and a quote. If it works for you, we plan the music together before the night. An enquiry isn't a booking until we've both confirmed it.", "tags": ["home", "wedding", "party", "corporate", "venue"] }
+  ],
+
+  "planner": {
+    "occasions": ["Wedding", "Birthday", "Private party", "Corporate event", "Venue booking", "Something else"],
+    "styles": ["Soul & Motown", "Disco & funk", "80s classics", "90s & 00s", "House", "Reggae", "Drum & bass & jungle", "Latin house", "A bit of everything", "I'll leave it to Jason"],
+    "atmospheres": ["Relaxed and social", "A gradual build", "A proper dancefloor party", "A mixture throughout"],
+    "needs": ["Sound & lighting", "Microphone", "Hosting", "Background music", "Early setup", "Extended finish", "Advice"]
+  },
+
+  "credit": { "label": "Southsea Design Co.", "url": "https://southseadesign.co/" }
+}
