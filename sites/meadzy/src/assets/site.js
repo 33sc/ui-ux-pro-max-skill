@@ -116,6 +116,12 @@
     lb.addEventListener('touchend', (e) => { if (sx === null) return; const dx = e.changedTouches[0].clientX - sx; if (Math.abs(dx) > 50) show(idx + (dx < 0 ? 1 : -1)); sx = null; });
   }
 
+  /* ---------- record crate: selected sleeve tints the section ---------- */
+  $$('.mixes').forEach((sec) => {
+    const set = (li) => { $$('.sleeve', sec).forEach((x) => x.classList.toggle('is-active', x === li)); sec.style.setProperty('--crate-accent', li.dataset.accent); };
+    $$('.sleeve', sec).forEach((li) => { li.addEventListener('mouseenter', () => set(li)); li.addEventListener('focusin', () => set(li)); });
+  });
+
   /* ---------- reveal on scroll ---------- */
   const rev = $$('.reveal');
   if (!reduce && 'IntersectionObserver' in window) {
@@ -137,7 +143,7 @@
   $$('[data-enquire]').forEach((a) => a.addEventListener('click', (e) => {
     if (!form) return; // no form on this page: let the link go to the anchor/page
     e.preventDefault();
-    goToForm({ event: a.dataset.event, pkg: a.dataset.package });
+    goToForm({ event: a.dataset.event, pkg: a.dataset.package, music: a.dataset.music });
     history.replaceState(null, '', '#enquire');
   }));
 
@@ -272,6 +278,9 @@
     if ('IntersectionObserver' in window) {
       if (hero) new IntersectionObserver(([e]) => { heroOut = !e.isIntersecting; upd(); }).observe(hero); else heroOut = true;
       if (enq) new IntersectionObserver(([e]) => { formIn = e.isIntersecting; upd(); }, { rootMargin: '0px 0px -20% 0px' }).observe(enq);
+      // hide while the on-screen keyboard is likely open
+      d.addEventListener('focusin', (e) => { if (e.target.matches('input,select,textarea')) html.classList.add('kb-open'); });
+      d.addEventListener('focusout', () => html.classList.remove('kb-open'));
       const foot = $('.site-footer'); if (foot) new IntersectionObserver(([e]) => { bar.style.visibility = e.isIntersecting ? 'hidden' : ''; }).observe(foot);
     }
   }

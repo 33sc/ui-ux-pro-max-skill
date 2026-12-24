@@ -191,6 +191,20 @@ html.is-locked,html.is-locked body{overflow:hidden}
 .sleeve-cta{font-weight:600;color:var(--coral);margin-top:4px}
 .crate-foot{margin-top:clamp(40px,5vw,64px);display:flex;gap:12px;flex-wrap:wrap}
 
+.sleeve-ask{display:inline-flex;align-items:center;gap:8px;margin-top:10px;min-height:44px;font-weight:600;font-size:.92rem;text-decoration:none;color:var(--ivory);border-bottom:1px solid var(--line-2)}
+.sleeve-ask:hover{color:var(--coral);border-color:var(--coral)}
+.sleeve-ask:hover .arr{transform:translateX(4px)}
+.mixes .h2 em{color:var(--crate-accent,var(--coral));transition:color .5s var(--ease)}
+.mixes .crate{--rule:var(--crate-accent,var(--line-2))}
+.sleeve.is-active .sleeve-title{color:var(--crate-accent,var(--ivory))}
+.quotes-solo{border-top:1px solid var(--line)}
+.quotes-solo .q-lead{padding-top:clamp(40px,5vw,72px)}
+.hero-scroll{position:absolute;left:50%;bottom:24px;transform:translateX(-50%);display:grid;justify-items:center;gap:8px;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--stone);text-decoration:none;min-height:44px}
+.hero-scroll-line{width:1px;height:40px;background:linear-gradient(var(--line-2),var(--line-2));position:relative;overflow:hidden}
+.hero-scroll-line::after{content:"";position:absolute;left:0;top:-40%;width:1px;height:40%;background:var(--coral);animation:scrollcue 2.2s var(--ease) infinite}
+@keyframes scrollcue{to{top:100%}}
+.kb-open .book-bar{transform:translateY(140%)!important}
+
 /* occasions */
 .occ{display:grid;grid-template-columns:minmax(240px,.7fr) 2fr;gap:clamp(24px,4vw,64px)}
 .occ-tabs{display:grid;align-content:start;border-top:1px solid var(--line)}
@@ -471,6 +485,7 @@ cite{font-style:normal;display:flex;gap:10px;flex-wrap:wrap;align-items:baseline
   .hero-media::after{background:linear-gradient(0deg,var(--ink) 0%,rgba(16,16,16,0) 45%)}
   .hero-in{padding-top:0;margin-top:calc(-1 * clamp(56px,16vw,120px));position:relative}
   .hero-now{position:static;margin:0 var(--gut) var(--s7);max-width:none}
+  .hero-scroll{display:none}
   .phero-grid,.about-grid,.prose-grid,.faq-grid,.enquire-grid,.area-grid,.sec-head-row{grid-template-columns:1fr}
   .phero-media{aspect-ratio:16/11;order:-1}
   .vinyl-stack{display:none}

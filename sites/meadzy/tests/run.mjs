@@ -10,7 +10,7 @@ const { chromium } = require('playwright');
 
 const BASE = process.env.BASE || 'http://localhost:4321';
 const PAGES = ['/', '/wedding-dj-portsmouth', '/party-dj-portsmouth', '/corporate-event-dj', '/venue-dj', '/mixes', '/about', '/packages', '/contact', '/privacy', '/brand', '/404'];
-const WIDTHS = [320, 360, 390, 414, 768, 1024, 1280, 1440, 1920];
+const WIDTHS = [320, 360, 375, 390, 414, 430, 768, 1024, 1280, 1440, 1920];
 const AXE = process.env.AXE && existsSync(process.env.AXE) ? readFileSync(process.env.AXE, 'utf8') : null;
 
 let pass = 0, fail = 0; const failures = [];

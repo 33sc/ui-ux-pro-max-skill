@@ -8,8 +8,11 @@ import * as S from './sections.mjs';
 
 const DIST = join(ROOT, 'dist');
 // Preview builds (anything not built for production) are noindex.
-// Set SITE_ENV=production for the live build; Vercel previews set VERCEL_ENV=preview.
-const PROD = (process.env.SITE_ENV || process.env.VERCEL_ENV) === 'production';
+// Set SITE_ENV=production to force an indexable build.
+// Only a production deployment that is actually served on meadzy.com counts; previews and
+// any other Vercel project (e.g. the separate redesign preview project) stay noindex.
+const PROD = process.env.SITE_ENV === 'production' ||
+  (process.env.VERCEL_ENV === 'production' && /(^|\.)meadzy\.com$/.test(process.env.VERCEL_PROJECT_PRODUCTION_URL || ''));
 
 rmSync(DIST, { recursive: true, force: true });
 mkdirSync(join(DIST, 'assets'), { recursive: true });
@@ -45,13 +48,14 @@ function page(def, body) {
     S.statement(),
     S.mixes({ n: '01' }),
     S.occasions({ n: '02' }),
+    S.testimonials({ tag: 'home', part: 'first' }),
     S.about({ n: '03' }),
     S.recordBag(),
-    S.testimonials({ tag: 'home' }),
-    S.packages({ n: '04' }),
-    S.gallery({ n: '05' }),
+    S.gallery({ n: '04' }),
+    S.packages({ n: '05' }),
     S.planner({ n: '06' }),
     S.steps(),
+    S.testimonials({ tag: 'home', part: 'rest' }),
     f.html,
     S.enquiry({ n: '08' }),
   ].join('\n'));

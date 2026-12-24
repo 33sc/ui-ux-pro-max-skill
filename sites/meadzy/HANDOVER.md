@@ -13,15 +13,15 @@
 |---|---|---|
 | Brand | Pink, Bebas Neue, Poppins | Ink, ivory and coral. Anton display, Instrument Sans body, Instrument Serif italic accents. Proposed new SVG wordmark and MZ monogram (§3) |
 | Structure | One long page | Home, plus 4 service pages, Mixes, About, Packages, Contact, Privacy, 404 and a private brand review page |
-| Mixes | Embedded players | A "record crate" of 6 original sleeve designs. Each links to the real track on SoundCloud. No fake players, no hosted audio |
+| Mixes | Embedded players | A "record crate" of 6 original sleeve designs. Hovering or focusing a sleeve slides the record out and tints the section in that sleeve's colour. Each sleeve links to the real track on SoundCloud, and "Ask for this sound" carries the genre into the form. No fake players, no hosted audio |
 | Events | Generic | "What's the occasion?" with 6 event types, each with its own copy. Every CTA preselects the event type in the form |
 | Packages | Cards | A track-list layout plus a comparison table on /packages. Prices unchanged. Each "Enquire" button preselects that package |
 | Planner | — | "Plan your night": 4 steps with visible rules (§5). Answers carry into the form. Can be skipped |
 | Form | Name, email, message | "Check my date". 5 required fields, 5 optional ones behind "Add more detail". Inline validation, loading, success and failure states, double-submit guard, honeypot, privacy line. **Never shows success unless the backend accepted the enquiry** |
 | About | Included the "4 kids" stat | "Hi, I'm Jason." The stat is gone; "dad of four" now sits naturally in the full bio on /about |
 | Gallery | — | "Behind the decks", 6 real photos, accessible lightbox (keyboard, swipe, focus trap) |
-| Testimonials | 4 quotes | The same 4 genuine quotes, nothing added |
-| FAQs | — | 13 FAQs, answered only from information already on your sites |
+| Testimonials | 4 quotes | The same 4 genuine quotes, nothing added. Luke's sits straight after the events section; the rest come later, before the FAQs. The fourth, anonymous birthday quote is taken word for word from the current site |
+| FAQs | — | 14 FAQs, answered only from information already on your sites |
 | Footer | — | "See you on the dancefloor.", oversized wordmark, links, dynamic year, Southsea Design Co. credit (unchanged) |
 | SEO | Single page | Unique titles and descriptions, canonical tags, Open Graph, sitemap, robots, honest schema (§8), 301/308 redirects from old URLs |
 
@@ -33,6 +33,7 @@ All in `sites/meadzy/screenshots/`:
 
 | | |
 |---|---|
+| `00-baseline-current-desktop.jpg` / `-mobile.jpg` | The current live site, for comparison |
 | `01-home-desktop.jpg` | Hero, 1440px |
 | `02-home-mobile.jpg` | Hero, 390px |
 | `03-mixes-desktop.jpg` | Record crate |
@@ -88,10 +89,10 @@ Each result lists the specific reasons. "Use this in my enquiry" fills in the ev
 
 ## 6. Verified vs not verified
 
-**Verified by automated tests** (`tests/run.mjs`, 350 checks, all passing):
+**Verified by automated tests** (`tests/run.mjs`, 374 checks, all passing):
 
 - Every page loads, with one h1, a title, a description, a canonical tag, valid JSON-LD, no duplicate ids, no broken images and no console errors.
-- No horizontal scrolling at 320, 360, 390, 414, 768, 1024, 1280, 1440 and 1920px, on all 12 pages.
+- No horizontal scrolling at 320, 360, 375, 390, 414, 430, 768, 1024, 1280, 1440 and 1920px, on all 12 pages.
 - Mobile menu: opens, focus moves inside, Tab and Shift+Tab stay trapped, Escape closes and returns focus, page scroll locks and unlocks, links close the menu.
 - Tabs work with arrow keys, Home and End. Lightbox works with keyboard, focus trap and return focus.
 - Event and package CTAs preselect the form. All six planner rules produce the right package and carry into the form. The skip link works.
@@ -261,7 +262,7 @@ To include the accessibility scan, set `AXE=/path/to/axe.min.js`.
 
 1. Add the Web3Forms key and send **one** real test enquiry yourself. Check it arrives at vibes@meadzy.com.
 2. Decide on the wordmark, the "Recommended" label and "From" pricing (§11).
-3. Build for production with `SITE_ENV=production` (`npm run build:prod`). On Vercel, production deployments do this by themselves because `VERCEL_ENV=production`. This removes `noindex` and opens `robots.txt`.
+3. Build for production with `SITE_ENV=production` (`npm run build:prod`). On Vercel this happens by itself only for a production deployment whose production domain is meadzy.com; every other deployment, including the separate preview project, stays noindex. This removes `noindex` and opens `robots.txt`.
 4. Point meadzy.com at the new deployment (the domain is already on Vercel). **I have not done this.** It is your call, and it replaces the current live site.
 5. After launch:
    - submit `https://meadzy.com/sitemap.xml` in Google Search Console

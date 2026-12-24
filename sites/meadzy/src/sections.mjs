@@ -27,7 +27,7 @@ export function hero() {
     <p class="hero-intro reveal">${esc(h.intro)}</p>
     <div class="hero-ctas reveal">
       <a class="btn btn-coral btn-lg" href="#enquire" data-enquire>Check my date ${arrow}</a>
-      <a class="btn btn-ghost btn-lg" href="#mixes">Listen to my mixes</a>
+      <a class="btn btn-ghost btn-lg" href="#mixes">Explore the mixes</a>
     </div>
     <ul class="hero-proof reveal" aria-label="What you get">
       ${h.reassurance.map((r) => `<li>${tick}${esc(r)}</li>`).join('')}
@@ -38,6 +38,7 @@ export function hero() {
     <span class="hero-now-disc" aria-hidden="true"></span>
     <span class="hero-now-txt"><span class="hero-now-label">Featured mix</span><span class="hero-now-title">${esc(mix.title)}</span><span class="hero-now-cta">Listen on SoundCloud ${ext}<span class="sr-only"> (opens in a new tab)</span></span></span>
   </a>
+  <a class="hero-scroll" href="#mixes"><span class="hero-scroll-line" aria-hidden="true"></span>Scroll</a>
 </section>`;
 }
 
@@ -89,7 +90,7 @@ export function mixes({ heading = true, n = '01', all = true } = {}) {
     </div>` : '<h2 id="mixes-h" class="sr-only">All mixes</h2>'}
     <ul class="crate" role="list">
       ${list.map((m, i) => `
-      <li class="sleeve reveal" style="--d:${i * 60}ms">
+      <li class="sleeve reveal" style="--d:${i * 60}ms" data-accent="${m.colors.accent === '#1A1210' ? m.colors.bg : m.colors.accent}">
         <a class="sleeve-link" href="${m.url}" target="_blank" rel="noopener">
           <span class="sleeve-wrap">
             <span class="sleeve-vinyl" aria-hidden="true" style="--label:${m.colors.accent}"></span>
@@ -103,6 +104,7 @@ export function mixes({ heading = true, n = '01', all = true } = {}) {
             <span class="sleeve-cta">Listen on SoundCloud ${ext}<span class="sr-only"> (opens in a new tab)</span></span>
           </span>
         </a>
+        <a class="sleeve-ask" href="#enquire" data-enquire data-music="${esc(m.genre)}">Ask for this sound <span class="sr-only">(${esc(m.title)})</span>${arrow}</a>
       </li>`).join('')}
     </ul>
     <p class="crate-foot"><a class="link" href="https://soundcloud.com/meadzy333" target="_blank" rel="noopener">All mixes on SoundCloud ${ext}<span class="sr-only"> (opens in a new tab)</span></a>${all ? ` <span class="muted">·</span> <a class="link" href="/mixes">Mix guide</a>` : ''}</p>
@@ -225,22 +227,26 @@ const manifest = JSON.parse(readFileSync(join(ROOT, 'src/img/gen/manifest.json')
 function maxW(name) { const w = manifest[name].widths; return w.filter((x) => x <= 1100).at(-1); }
 
 /* ---------- Testimonials ---------- */
-export function testimonials({ tag = 'home', n = '' } = {}) {
-  const list = site.testimonials.filter((t) => t.tags.includes(tag));
+export function testimonials({ tag = 'home', n = '', part = 'all' } = {}) {
+  let list = site.testimonials.filter((t) => t.tags.includes(tag));
+  if (part === 'first') list = list.slice(0, 1);
+  if (part === 'rest') list = list.slice(1);
   if (!list.length) return '';
   const [first, ...rest] = list;
+  const hid = `quotes-h-${part}`;
   const who = (t) => `<cite>${t.name ? `<span class="t-name">${esc(t.name)}</span>` : ''}<span class="t-ctx">${esc(t.context)}</span></cite>`;
+  const lead = part !== 'rest';
   return `
-<section class="section quotes" aria-labelledby="quotes-h">
+<section class="section quotes${part === 'first' ? ' quotes-solo' : ''}" aria-labelledby="${hid}">
   <div class="wrap">
     ${n ? eyebrow(n, 'Kind words') : '<p class="eyebrow">Kind words</p>'}
-    <h2 id="quotes-h" class="sr-only">What people say</h2>
-    <figure class="q-lead reveal">
+    <h2 id="${hid}" class="sr-only">What people say</h2>
+    ${lead ? `<figure class="q-lead reveal">
       <span class="q-mark" aria-hidden="true">“</span>
       <blockquote><p>${esc(first.quote)}</p></blockquote>
       <figcaption>${who(first)}</figcaption>
-    </figure>
-    ${rest.length ? `<div class="q-row">${rest.map((t, i) => `
+    </figure>` : ''}
+    ${(lead ? rest : list).length ? `<div class="q-row">${(lead ? rest : list).map((t, i) => `
       <figure class="q-card reveal" style="--d:${i * 70}ms">
         <blockquote><p>${esc(t.quote)}</p></blockquote>
         <figcaption>${who(t)}</figcaption>
