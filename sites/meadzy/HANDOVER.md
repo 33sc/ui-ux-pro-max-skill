@@ -2,7 +2,7 @@
 
 **Concept:** *Your people. Your music.*
 **Status:** built, tested and deployed as a **separate preview**. The live site at meadzy.com has **not** been touched.
-**Preview URL:** see "Preview deployment" below.
+**Preview URL:** https://meadzy-redesign.vercel.app (noindex)
 **Source:** `sites/meadzy/` on branch `claude/zen-ritchie-110f5v` of `33sc/ui-ux-pro-max-skill`.
 
 ---
@@ -271,4 +271,9 @@ To include the accessibility scan, set `AXE=/path/to/axe.min.js`.
 
 ## Preview deployment
 
-The preview is a separate Vercel project, so the `meadzy-live` project and the meadzy.com domain are untouched. See the deployment section of the delivery message for the URL. It is a noindex build.
+**https://meadzy-redesign.vercel.app**
+
+- A separate Vercel project, `meadzy-redesign`. It builds from `sites/meadzy` on the `claude/zen-ritchie-110f5v` branch.
+- The `meadzy-live` project and the meadzy.com domain have not been touched.
+- Checked on the live preview: every page carries `noindex`, and robots.txt is `Disallow: /`. The build only becomes indexable when it is a production deployment whose production domain is meadzy.com.
+- Vercel labels this deployment "production", but that only means production for the `meadzy-redesign` project. It has nothing to do with meadzy.com.
